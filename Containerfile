@@ -20,7 +20,7 @@ RUN git clone https://github.com/miskcoo/ugreen_leds_controller.git /src \
 # Stage 2: Minimal runtime image
 # ============================================================
 
-FROM docker.io/library/alpine:3.23
+FROM docker.io/library/alpine:latest
 
 # Bash is required by our monitoring script.
 # BusyBox supplies sleep, readlink and other basic utilities.
