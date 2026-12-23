@@ -14,8 +14,8 @@ ATA_PORTS=${ATA_PORTS:-"1 2 3 4"} # ATA ports corresponding to bays 1-4, in orde
 # LED configuration
 LED_BRIGHTNESS=${LED_BRIGHTNESS:-32} # Default 12.5% brightness
 LED_POWER_COLOR=${LED_POWER_COLOR:-"255 255 255"} # Default white
-LED_NETWORK_COLOR=${LED_NETWORK_COLOR:-"0 255 0"} # Default green
-LED_DISK_COLOR=${LED_DISK_COLOR:-"0 128 255"} # Default blue
+LED_NETWORK_COLOR=${LED_NETWORK_COLOR:-"255 255 0"} # Default yellow
+LED_DISK_COLOR=${LED_DISK_COLOR:-"0 255 0"} # Default green
 
 # Activity monitoring
 POLL_INTERVAL=${POLL_INTERVAL:-0.2} # Polling every 200 milliseconds
