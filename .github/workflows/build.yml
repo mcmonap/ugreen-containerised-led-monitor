@@ -5,6 +5,8 @@ on:
     branches:
       - main
   workflow_dispatch:
+  schedule:
+    - cron: '47 18 23 * *'
 
 permissions:
   contents: read
@@ -34,6 +36,8 @@ jobs:
           context: .
           file: ./Containerfile
           push: true
+          pull: true
+          no-cache: true
           platforms: linux/amd64
           tags: ghcr.io/mcmonap/ugreen-containerised-led-monitor:latest
           labels: |
